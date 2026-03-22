@@ -1,0 +1,131 @@
+.testimonial-section {
+  padding: 140px 40px;
+  background-color: var(--charcoal);
+  color: var(--white);
+}
+
+.testimonial-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonial-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.testimonial-label {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 32px;
+}
+
+.testimonial-headline {
+  font-size: clamp(36px, 4vw, 56px);
+  color: var(--white);
+  margin-bottom: 48px;
+  line-height: 1.2;
+}
+
+.testimonial-quote {
+  font-family: var(--serif);
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.6;
+  color: var(--white);
+  opacity: 0.95;
+  margin-bottom: 48px;
+  font-style: italic;
+  position: relative;
+  padding: 0 40px;
+  
+  &::before {
+    content: '"';
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 120px;
+    color: var(--gold);
+    opacity: 0.3;
+    font-family: var(--serif);
+    line-height: 1;
+  }
+}
+
+.testimonial-author {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.author-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.author-location {
+  font-size: 14px;
+  color: var(--gray-medium);
+}
+
+.author-project {
+  font-size: 14px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.testimonial-stats {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 60px;
+  padding-top: 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  
+  @media (max-width: 768px) {
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.testimonial-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+
+.stat-value {
+  font-family: var(--serif);
+  font-size: 48px;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.stat-desc {
+  font-size: 13px;
+  color: var(--gray-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

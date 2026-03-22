@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@types/node": "^25.5.0",
+    "framer-motion": "^12.38.0"
+  }
+}
